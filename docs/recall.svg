@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="388" viewBox="0 0 760 388" role="img" aria-label="Recall at 5 by retrieval mode. Hybrid with query translation is highest on all questions and on Spanish questions.">
+<style>
+.bg{fill:#fff;stroke:#d9dde5}.title{fill:#14171f;font:600 17px -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+.head{fill:#14171f;font:600 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+.ink{fill:#14171f;font:600 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif}.muted{fill:#566072;font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+.track{fill:#eef0f4}.bar{fill:#8b94a5}.accent{fill:#2f5bd7}
+@media (prefers-color-scheme:dark){.bg{fill:#0d1117;stroke:#30363d}.title,.head,.ink{fill:#eef0f4}.muted{fill:#a3acbb}.track{fill:#1b2029}.bar{fill:#6b7484}.accent{fill:#7f9fff}}
+</style>
+<rect class="bg" x=".5" y=".5" width="759" height="387" rx="10"/>
+<text class="title" x="24" y="34">Recall@5 by retrieval mode</text>
+<text class="head" x="24" y="70">All 45 questions</text>
+<text class="muted" x="24" y="98">Keyword</text>
+<rect class="track" x="194" y="87" width="500" height="14" rx="4"/>
+<rect class="bar" x="194" y="87" width="366.5" height="14" rx="4"><title>Keyword: 0.733</title></rect>
+<text class="muted" x="704" y="99">0.733</text>
+<text class="muted" x="24" y="128">Vector</text>
+<rect class="track" x="194" y="117" width="500" height="14" rx="4"/>
+<rect class="bar" x="194" y="117" width="333.5" height="14" rx="4"><title>Vector: 0.667</title></rect>
+<text class="muted" x="704" y="129">0.667</text>
+<text class="muted" x="24" y="158">Hybrid</text>
+<rect class="track" x="194" y="147" width="500" height="14" rx="4"/>
+<rect class="bar" x="194" y="147" width="366.5" height="14" rx="4"><title>Hybrid: 0.733</title></rect>
+<text class="muted" x="704" y="159">0.733</text>
+<text class="ink" x="24" y="188">Hybrid + translation</text>
+<rect class="track" x="194" y="177" width="500" height="14" rx="4"/>
+<rect class="accent" x="194" y="177" width="411.0" height="14" rx="4"><title>Hybrid + translation: 0.822</title></rect>
+<text class="ink" x="704" y="189">0.822</text>
+<text class="head" x="24" y="238">The 10 Spanish questions</text>
+<text class="muted" x="24" y="266">Keyword</text>
+<rect class="track" x="194" y="255" width="500" height="14" rx="4"/>
+<rect class="bar" x="194" y="255" width="200.0" height="14" rx="4"><title>Keyword: 0.400</title></rect>
+<text class="muted" x="704" y="267">0.400</text>
+<text class="muted" x="24" y="296">Vector</text>
+<rect class="track" x="194" y="285" width="500" height="14" rx="4"/>
+<rect class="bar" x="194" y="285" width="100.0" height="14" rx="4"><title>Vector: 0.200</title></rect>
+<text class="muted" x="704" y="297">0.200</text>
+<text class="muted" x="24" y="326">Hybrid</text>
+<rect class="track" x="194" y="315" width="500" height="14" rx="4"/>
+<rect class="bar" x="194" y="315" width="250.0" height="14" rx="4"><title>Hybrid: 0.500</title></rect>
+<text class="muted" x="704" y="327">0.500</text>
+<text class="ink" x="24" y="356">Hybrid + translation</text>
+<rect class="track" x="194" y="345" width="500" height="14" rx="4"/>
+<rect class="accent" x="194" y="345" width="450.0" height="14" rx="4"><title>Hybrid + translation: 0.900</title></rect>
+<text class="ink" x="704" y="357">0.900</text>
+</svg>

@@ -4,6 +4,21 @@ A RAG assistant over the Odoo 19 developer docs and my [Odoo 14 → 19 migration
 
 It runs on PostgreSQL with pgvector and local Ollama models. It needs no API keys and has no per-call cost.
 
+```console
+$ uv run python -m odoo_rag.ask "¿Cómo ejecuto solo algunos tests desde la línea de comandos?"
+Para ejecutar solo algunos tests desde la línea de comandos, puedes utilizar
+el comando `odoo-bin --test-tags` con los tags correspondientes.
+$ odoo-bin --test-tags '/sale,-slow'
+
+[2] developer_reference_backend_testing.rst | Testing Python code > Test selection > Invocation
+[3] developer_reference_backend_testing.rst | Testing Python code > Test selection > Examples
+
+$ uv run python -m odoo_rag.ask "What is the capital of France?"
+NOT_IN_DOCS
+```
+
+A real run, shortened. The first question is in Spanish and the docs are in English. The second is out of scope, so the assistant refuses. [Project write-up →](https://ssebv.github.io/projects/odoo-rag.html)
+
 ## How it works
 
 1. **Ingest:** 14 documents become 341 chunks that keep their section path (`Testing Python code > Test selection > Invocation`).
@@ -14,6 +29,8 @@ It runs on PostgreSQL with pgvector and local Ollama models. It needs no API key
 ## Results
 
 Measured on 45 hand-written questions (35 in English, 10 in Spanish). A hit is a chunk from the expected file that contains the expected phrase. The numbers come from [`evals/results.json`](evals/results.json).
+
+![Recall@5 by retrieval mode. Hybrid with translation scores 0.822 on all questions and 0.900 on Spanish questions.](docs/recall.svg)
 
 | Mode | Recall@1 | Recall@5 | Recall@10 | MRR | Recall@5 (Spanish) |
 |---|---|---:|---:|---:|---:|
