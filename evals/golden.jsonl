@@ -1,0 +1,45 @@
+{"q": "How do I stop a data file from overwriting records that users edited when the module is updated?", "source": "developer_reference_backend_data.rst", "phrase": "noupdate", "lang": "en", "terms": ["noupdate"]}
+{"q": "Which attribute decides whether a missing record gets created again during a module update?", "source": "developer_reference_backend_data.rst", "phrase": "forcecreate", "lang": "en"}
+{"q": "How can a module install itself automatically once everything it needs is present?", "source": "developer_reference_backend_module.rst", "phrase": "auto_install", "lang": "en", "terms": ["auto_install"]}
+{"q": "How do I declare that my addon needs a third-party Python package?", "source": "developer_reference_backend_module.rst", "phrase": "external_dependencies", "lang": "en", "terms": ["external_dependencies"]}
+{"q": "How do I run a test after the whole registry has loaded instead of right after its own module?", "source": "developer_reference_backend_testing.rst", "phrase": "post_install", "lang": "en", "terms": ["post_install"]}
+{"q": "How do I choose from the command line which tests are executed?", "source": "developer_reference_backend_testing.rst", "phrase": "test-tags", "lang": "en", "terms": ["test-tags"]}
+{"q": "Which sequence field tells me the real next number that will be issued?", "source": "field_notes.md", "phrase": "number_next_actual", "lang": "en", "terms": ["number_next_actual"]}
+{"q": "How do I read the code of a chart of accounts entry with raw SQL after the upgrade?", "source": "field_notes.md", "phrase": "code_store", "lang": "en", "terms": ["code_store"]}
+{"q": "Why does code that selected product lines in version 14 now process nothing and raise no error?", "source": "field_notes.md", "phrase": "display_type", "lang": "en", "terms": ["display_type"]}
+{"q": "Why did a list view I just added become what every company sees by default?", "source": "field_notes.md", "phrase": "alphabetical name", "lang": "en", "terms": ["priority"]}
+{"q": "I deployed a bug fix on Odoo.sh and my logging never appears, what could be wrong with the addons path?", "source": "field_notes.md", "phrase": "src/enterprise", "lang": "en", "terms": ["addons-path"]}
+{"q": "I changed a view from the shell and the server keeps rendering the old template, what am I missing?", "source": "field_notes.md", "phrase": "clear_cache", "lang": "en", "terms": ["clear_cache"]}
+{"q": "Why can an administrator print a document while a whole group of users gets an error?", "source": "field_notes.md", "phrase": "AccessError", "lang": "en"}
+{"q": "How do rules that apply to everyone differ from rules that apply only to certain groups?", "source": "developer_reference_backend_security.rst", "phrase": "global rules", "lang": "en"}
+{"q": "How should I pass user input safely when writing a raw database query?", "source": "developer_reference_backend_security.rst", "phrase": "SQL injections", "lang": "en"}
+{"q": "How do I mark a string as safe HTML so that it is not escaped?", "source": "developer_reference_backend_security.rst", "phrase": "Markup", "lang": "en"}
+{"q": "What is the risk of model methods that anyone can call over RPC?", "source": "developer_reference_backend_security.rst", "phrase": "Unsafe Public Methods", "lang": "en"}
+{"q": "Which profiler component samples the call stack at regular intervals?", "source": "developer_reference_backend_performance.rst", "phrase": "Periodic collector", "lang": "en"}
+{"q": "How do I avoid calling create once per record inside a loop?", "source": "developer_reference_backend_performance.rst", "phrase": "Batch operations", "lang": "en"}
+{"q": "How do I schedule a server method to run automatically every day?", "source": "developer_reference_backend_actions.rst", "phrase": "ir.cron", "lang": "en"}
+{"q": "Which action type opens a list or form of a given model?", "source": "developer_reference_backend_actions.rst", "phrase": "act_window", "lang": "en"}
+{"q": "How do I send extra data computed in Python to a report template?", "source": "developer_reference_backend_reports.rst", "phrase": "_get_report_values", "lang": "en", "terms": ["_get_report_values"]}
+{"q": "Where do I define page size and margins of a printed document?", "source": "developer_reference_backend_reports.rst", "phrase": "paperformat", "lang": "en"}
+{"q": "Which upgrade script phase runs before the module is loaded?", "source": "developer_reference_upgrades_upgrade_scripts.rst", "phrase": "pre-phase", "lang": "en", "terms": ["pre"]}
+{"q": "What function must an upgrade script define and which arguments does it receive?", "source": "developer_reference_upgrades_upgrade_scripts.rst", "phrase": "def migrate", "lang": "en", "terms": ["migrate"]}
+{"q": "How can I check that my upgrade script behaves correctly?", "source": "developer_reference_upgrades_upgrade_utils.rst", "phrase": "Testing upgrade scripts", "lang": "en"}
+{"q": "How do I get a copy of my database on the new version to try it out?", "source": "administration_upgrade.rst", "phrase": "Obtaining an upgraded test database", "lang": "en"}
+{"q": "What does the upgrade guarantee cover and what does it leave out?", "source": "administration_upgrade.rst", "phrase": "Service-level agreement", "lang": "en"}
+{"q": "How do I add scheduled to-dos for users on my own model?", "source": "developer_reference_backend_mixins.rst", "phrase": "mail.activity.mixin", "lang": "en"}
+{"q": "How do I log changes of a field in the record's conversation history?", "source": "developer_reference_backend_mixins.rst", "phrase": "tracking=", "lang": "en"}
+{"q": "How do I add a toggle that shows or hides a record on the website?", "source": "developer_reference_backend_mixins.rst", "phrase": "website.published", "lang": "en"}
+{"q": "How do I declare a uniqueness rule enforced by the database?", "source": "developer_reference_backend_orm.rst", "phrase": "models.Constraint", "lang": "en"}
+{"q": "How do I get a recordset that carries different context values?", "source": "developer_reference_backend_orm.rst", "phrase": "with_context", "lang": "en"}
+{"q": "How can one model reuse another model's fields through a link, storing them in the other table?", "source": "developer_reference_backend_orm.rst", "phrase": "_inherits", "lang": "en"}
+{"q": "How does a controller expose a URL to the browser?", "source": "developer_reference_backend_http.rst", "phrase": "route", "lang": "en"}
+{"q": "¿Cómo evito que actualizar el módulo sobrescriba los registros que editaron los usuarios?", "source": "developer_reference_backend_data.rst", "phrase": "noupdate", "lang": "es", "terms": ["noupdate"]}
+{"q": "¿Cómo ejecuto una prueba cuando ya se instalaron todos los módulos?", "source": "developer_reference_backend_testing.rst", "phrase": "post_install", "lang": "es", "terms": ["post_install"]}
+{"q": "¿Qué campo muestra el verdadero siguiente número de una secuencia?", "source": "field_notes.md", "phrase": "number_next_actual", "lang": "es", "terms": ["number_next_actual"]}
+{"q": "¿Cómo leo el código de una cuenta contable con SQL después de la migración?", "source": "field_notes.md", "phrase": "code_store", "lang": "es", "terms": ["code_store"]}
+{"q": "¿Cómo paso datos del usuario de forma segura en una consulta SQL directa?", "source": "developer_reference_backend_security.rst", "phrase": "SQL injections", "lang": "es"}
+{"q": "¿Cómo programo un método para que corra todos los días de forma automática?", "source": "developer_reference_backend_actions.rst", "phrase": "ir.cron", "lang": "es"}
+{"q": "¿Qué fase de un script de actualización corre antes de cargar el módulo?", "source": "developer_reference_upgrades_upgrade_scripts.rst", "phrase": "pre-phase", "lang": "es"}
+{"q": "¿Cómo hago que un módulo se instale solo cuando están sus dependencias?", "source": "developer_reference_backend_module.rst", "phrase": "auto_install", "lang": "es", "terms": ["auto_install"]}
+{"q": "¿Por qué el administrador puede imprimir un documento y un grupo de usuarios recibe un error?", "source": "field_notes.md", "phrase": "AccessError", "lang": "es"}
+{"q": "¿Cómo envío datos calculados en Python a la plantilla de un reporte?", "source": "developer_reference_backend_reports.rst", "phrase": "_get_report_values", "lang": "es", "terms": ["_get_report_values"]}

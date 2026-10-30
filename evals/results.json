@@ -1,0 +1,85 @@
+{
+  "questions": 45,
+  "retrieval": {
+    "keyword": {
+      "recall@1": 0.244,
+      "recall@5": 0.733,
+      "recall@10": 0.756,
+      "mrr": 0.43,
+      "recall@5_en": 0.829,
+      "recall@5_es": 0.4,
+      "latency_ms_p50": 97.3,
+      "latency_ms_p95": 4679.2
+    },
+    "vector": {
+      "recall@1": 0.556,
+      "recall@5": 0.667,
+      "recall@10": 0.8,
+      "mrr": 0.609,
+      "recall@5_en": 0.8,
+      "recall@5_es": 0.2,
+      "latency_ms_p50": 670.5,
+      "latency_ms_p95": 8970.2
+    },
+    "hybrid": {
+      "recall@1": 0.533,
+      "recall@5": 0.733,
+      "recall@10": 0.756,
+      "mrr": 0.631,
+      "recall@5_en": 0.8,
+      "recall@5_es": 0.5,
+      "latency_ms_p50": 423.3,
+      "latency_ms_p95": 898.7
+    },
+    "hybrid_translated": {
+      "recall@1": 0.667,
+      "recall@5": 0.822,
+      "recall@10": 0.844,
+      "mrr": 0.744,
+      "recall@5_en": 0.8,
+      "recall@5_es": 0.9,
+      "latency_ms_p50": 230.9,
+      "latency_ms_p95": 12498.2
+    }
+  },
+  "answers": {
+    "questions_in_scope": 20,
+    "questions_out_of_scope": 8,
+    "citations_valid": 0.8,
+    "expected_terms_present": 0.9,
+    "wrongly_refused": 0.0,
+    "out_of_scope_refused": 0.875,
+    "seconds_p50": 20.3,
+    "tokens_per_answer": 1390,
+    "failures": [
+      {
+        "q": "How do I stop a data file from overwriting records that users edited when the module is updated?",
+        "text": "To prevent a data file from overwriting records that users edited, you need to set `forcecreate` to `False`. This attribute determines whether the record should be created if it doesn't exist. By setting it to `False`, you ensure that existing records are not overwritten when the module is updated. "
+      },
+      {
+        "q": "How do I choose from the command line which tests are executed?",
+        "text": "You can use the `--test-tags` option to select/filter tests to run on the command-line. This option defaults to \"+standard\", meaning tests tagged \"standard\" (explicitly or implicitly) will be run by default when starting Odoo with \"--test-enable\". You can specify multiple values to --test-tags, whic"
+      },
+      {
+        "q": "How do I read the code of a chart of accounts entry with raw SQL after the upgrade?",
+        "text": "To read the code of a chart of accounts entry with raw SQL after the upgrade, you need to use the `aml.code_store` column. The syntax is as follows:\n\n```sql\nSELECT code_store->>'1' AS code FROM account_account WHERE id = 42;\n```\n\nThis query will return the company-dependent code of the account entry"
+      },
+      {
+        "q": "How do I send extra data computed in Python to a report template?",
+        "text": "To send extra data computed in Python to a report template, you need to define a custom model that inherits from `AbstractModel` and override the `_get_report_values` method. In this method, you can access the rendering context and add your custom data using the `return` statement.\n\nFor example:\n\n``"
+      },
+      {
+        "q": "¿Cómo evito que actualizar el módulo sobrescriba los registros que editaron los usuarios?",
+        "text": "Para evitar que actualizar el módulo sobrescriba los registros que editaron los usuarios, puedes utilizar la función ``forcecreate=False`` en la ``record``. Esto significa que si un registro ya existe con el mismo ID, no se sobreescribirá.\n\n```python\nenv['ir.module.module'].search([('name', '=', 'yo"
+      },
+      {
+        "q": "¿Cómo envío datos calculados en Python a la plantilla de un reporte?",
+        "text": "Para enviar datos calculados en Python a la plantilla de un reporte, puedes utilizar el método `_get_report_values` de una clase que herede de `AbstractModel`. En este método, puedes acceder a los datos del reporte y calcular los valores necesarios.\n\nPor ejemplo:\n\n```python\nfrom odoo import api, mod"
+      },
+      {
+        "q": "¿Quién ganó el Mundial de fútbol de 2022?",
+        "text": "NO Tienes información en los documentos proporcionados."
+      }
+    ]
+  }
+}
